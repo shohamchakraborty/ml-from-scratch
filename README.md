@@ -1,5 +1,5 @@
 # ml-from-scratch
-![tests](https://github.com/shohamchakraborty/ml-from-scratch/actions/workflows/tests.yml/badge.svg)
+[![tests](https://github.com/shohamchakraborty/ml-from-scratch/actions/workflows/tests.yml/badge.svg)](https://github.com/shohamchakraborty/ml-from-scratch/actions/workflows/tests.yml)
 Five classic machine learning algorithms implemented from scratch in pure NumPy, with a
 scikit-learn-style API (`fit` / `predict` / `score`). Every algorithm is tested against
 scikit-learn on the same data: predictions, coefficients or tree structure must match.
