@@ -1,0 +1,29 @@
+# pyproject.toml tells pip how to build and install this project.
+# With it in place, `pip install -e .` makes `import mlscratch` work from anywhere
+# and picks up code changes immediately (-e = "editable").
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlscratch"
+version = "0.1.0"
+description = "Classic machine learning algorithms implemented from scratch in pure NumPy."
+readme = "README.md"
+requires-python = ">=3.10"
+# The package itself needs only NumPy. Everything else is for tests or the demo.
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+# pip install -e ".[test]"  -> what CI needs to run the tests
+test = ["pytest>=7", "scikit-learn>=1.3"]
+# pip install -e ".[dev]"   -> tests + the notebook tools
+dev = ["mlscratch[test]", "matplotlib>=3.7", "jupyter"]
+
+[tool.setuptools.packages.find]
+# Only ship the mlscratch package, not tests/ or notebooks/.
+include = ["mlscratch*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

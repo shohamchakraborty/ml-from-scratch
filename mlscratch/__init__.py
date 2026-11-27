@@ -1,0 +1,19 @@
+"""mlscratch: classic machine learning algorithms in pure NumPy.
+
+Everything a user needs is importable from the top level, e.g.
+    from mlscratch import train_test_split, accuracy_score
+"""
+
+from mlscratch.base import NotFittedError
+from mlscratch.utils import accuracy_score, mean_squared_error, r2_score, train_test_split
+
+__version__ = "0.1.0"
+
+# __all__ lists the public names. `from mlscratch import *` imports exactly these.
+__all__ = [
+    "NotFittedError",
+    "accuracy_score",
+    "mean_squared_error",
+    "r2_score",
+    "train_test_split",
+]
