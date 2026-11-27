@@ -6,6 +6,7 @@ Everything a user needs is importable from the top level, e.g.
 
 from mlscratch.base import NotFittedError
 from mlscratch.kmeans import KMeans
+from mlscratch.linear_regression import LinearRegression
 from mlscratch.utils import accuracy_score, mean_squared_error, r2_score, train_test_split
 
 __version__ = "0.1.0"
@@ -13,6 +14,7 @@ __version__ = "0.1.0"
 # __all__ lists the public names. `from mlscratch import *` imports exactly these.
 __all__ = [
     "KMeans",
+    "LinearRegression",
     "NotFittedError",
     "accuracy_score",
     "mean_squared_error",
