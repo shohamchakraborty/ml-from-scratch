@@ -273,6 +273,7 @@ class DecisionTreeClassifier:
         for f in range(n_features):
             values = np.unique(X[:, f])
             thresholds = (values[:-1] + values[1:]) / 2
+            thresholds = np.where(thresholds == values[1:], values[:-1], thresholds)
             for t in thresholds:
                 left = X[:, f] <= t
                 y_left, y_right = y[left], y[~left]
